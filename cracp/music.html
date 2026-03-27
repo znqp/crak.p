@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRACK.P - MUSIC MODULE</title>
+    <style>
+        body { 
+            background:#0a0a0a; color:#00ff41; 
+            font-family:'Courier New',monospace; 
+            padding:40px; margin:0; text-align:center; 
+        }
+        pre { 
+            font-size:16px; line-height:1.05; 
+            color:#00ff88; text-shadow:0 0 10px #00ff88; 
+        }
+        h1 { 
+            color:#ff00ff; text-shadow:0 0 25px #ff00ff; 
+        }
+        .content { 
+            max-width:820px; margin:0 auto; 
+            text-align:left; line-height:1.65; 
+        }
+        .back { 
+            margin:40px 0; padding:14px 35px; 
+            background:transparent; color:#ff00ff; 
+            border:2px solid #ff00ff; text-decoration:none; 
+            display:inline-block; 
+        }
+        .back:hover { 
+            background:#ff00ff; color:#000; 
+        }
+        #term { 
+            background:#000; border:2px solid #00ff41; 
+            padding:15px; font-size:15px; text-align:left; 
+            height:320px; overflow-y:auto; margin:20px auto; 
+        }
+        #term-input { 
+            background:transparent; border:none; 
+            color:#00ff41; font-family:inherit; 
+            font-size:15px; width:100%; outline:none; 
+        }
+    </style>
+</head>
+<body>
+    <h1>CRAK.P // MUSIC MODULE</h1>
+    <pre> ???? ??????? ?????????????? ??????? </pre>
+   
+    <div class="content">
+        <p><strong>MUSIC MODULE</strong></p><div style='background:#111; padding:25px; border:2px dashed #ff00ff; margin:30px 0;'><p>? Now Playing: <span id='now'>fish (Sped Up) - d2s1</span></p><div style='width:100%; height:10px; background:#222; margin:10px 0;'><div id='progress' style='height:100%; width:0%; background:#ff00ff;'></div></div><button onclick='playTrack(1)'>TRACK 01</button><button onclick='playTrack(2)'>TRACK 02</button><button onclick='playTrack(3)'>TRACK 03</button><audio id='player' src='fish (Sped Up) - d2s1.ogg'></audio><script>let player = document.getElementById('player');let progress = document.getElementById('progress');function playTrack(n) { let names = [  'fish (Sped Up) - d2s1.ogg',  'fish (Sped Up) - d2s1.ogg',  'fish (Sped Up) - d2s1.ogg' ]; document.getElementById('now').textContent = names[n-1]; player.currentTime = 0; player.play(); progress.style.width = '100%'; setTimeout(() => progress.style.width = '0%', 8000); console.log('Now playing:', names[n-1], '(actually fish)');}</script></div>
+    </div>
+    <a href="cracp_homepage.html" class="back">? RETURN TO MAINFRAME</a>
+
+    <!-- BACKGROUND MUSIC ON EVERY PAGE -->
+    <audio id="bgmusic" autoplay loop>
+        <source src="fish (Sped Up) - d2s1 (128k).ogg" type="audio/ogg">
+    </audio>
+
+    
+
+    <script>
+        // Music autoplay fallback for subpages
+        const audio = document.getElementById('bgmusic');
+        document.addEventListener('click', () => {
+            if (audio.paused) audio.play();
+        }, { once: true });
+    </script>
+</body>
+</html>
+    
