@@ -1,6 +1,6 @@
 # CRAK.P – Chaos, Noise, and Text
 
-Welcome to **CRAK.P**, a chaotic digital intersection of art, noise, and text. This webpage is a tribute to glitch aesthetics, cyberpunk neon, and the spirit of experimentation. More than just a website, CRAC.P is a **living experience**—hover, click, break it, glitch it, and explore the unexpected.
+Welcome to **CRAK.P**, a chaotic digital intersection of art, noise, and text. This webpage is a tribute to glitch aesthetics, cyberpunk neon, and the spirit of experimentation. More than just a website, CRAK.P is a **living experience**—hover, click, break it, glitch it, and explore the unexpected.
 
 ---
 
